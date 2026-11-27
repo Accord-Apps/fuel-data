@@ -1,108 +1,334 @@
 {
-  "updatedAt": "2026-11-27T00:00:00Z",
-  "effectivePeriod": "27 Nov 2026 - Current",
-  "notificationSource": "Finance Division / OGRA & PSO Official Tariff",
-  "items": [
+  "UpdatedAt": "2026-11-26T19:00:00+00:00",
+  "LastCheckedAt": "2026-11-27T19:55:23.5011961Z",
+  "EffectivePeriod": "27 Nov 2026 - Current",
+  "NotificationSource": "Finance Division / OGRA \u0026 PSO Official Tariff",
+  "Items": [
     {
-      "type": 0,
-      "name": "Euro5 Premier",
-      "urduName": "یورو 5 پریمئیر (پیٹرول)",
-      "price": 313.00,
-      "previousPrice": 314.00,
-      "unit": "/ Liter",
-      "currency": "PKR",
-      "iconEmoji": "🚗",
-      "breakdown": {
-        "exRefineryPrice": 224.50,
-        "petroleumLevy": 60.00,
-        "inlandFreightMargin": 8.50,
-        "omcMargin": 10.00,
-        "dealerMargin": 10.00,
-        "generalSalesTax": 0.00
-      }
+      "Type": 0,
+      "Name": "Euro5 Premier",
+      "UrduName": "\u06CC\u0648\u0631\u0648 5 \u067E\u0631\u06CC\u0645\u0626\u06CC\u0631 (\u067E\u06CC\u0679\u0631\u0648\u0644)",
+      "Price": 313.00,
+      "PreviousPrice": 314.00,
+      "Change": -1.00,
+      "Unit": "/ Liter",
+      "Currency": "PKR",
+      "IconEmoji": "\uD83D\uDE97",
+      "Breakdown": {
+        "ExRefineryPrice": 224.50,
+        "PetroleumLevy": 60.00,
+        "InlandFreightMargin": 8.50,
+        "OmcMargin": 10.00,
+        "DealerMargin": 10.00,
+        "GeneralSalesTax": 0.00
+      },
+      "LpgBreakdown": null
     },
     {
-      "type": 1,
-      "name": "Euro5 Octane+",
-      "urduName": "یورو 5 اوکٹین پلس (ہائی اوکٹین 97)",
-      "price": 399.00,
-      "previousPrice": 399.00,
-      "unit": "/ Liter",
-      "currency": "PKR",
-      "iconEmoji": "🏎️",
-      "breakdown": {
-        "exRefineryPrice": 298.00,
-        "petroleumLevy": 60.00,
-        "inlandFreightMargin": 10.00,
-        "omcMargin": 15.00,
-        "dealerMargin": 16.00,
-        "generalSalesTax": 0.00
-      }
+      "Type": 1,
+      "Name": "Euro5 Octane\u002B",
+      "UrduName": "\u06CC\u0648\u0631\u0648 5 \u0627\u0648\u06A9\u0679\u06CC\u0646 \u067E\u0644\u0633 (\u06C1\u0627\u0626\u06CC \u0627\u0648\u06A9\u0679\u06CC\u0646 97)",
+      "Price": 399.00,
+      "PreviousPrice": 399.00,
+      "Change": 0.00,
+      "Unit": "/ Liter",
+      "Currency": "PKR",
+      "IconEmoji": "\uD83C\uDFCE\uFE0F",
+      "Breakdown": {
+        "ExRefineryPrice": 298.00,
+        "PetroleumLevy": 60.00,
+        "InlandFreightMargin": 10.00,
+        "OmcMargin": 15.00,
+        "DealerMargin": 16.00,
+        "GeneralSalesTax": 0.00
+      },
+      "LpgBreakdown": null
     },
     {
-      "type": 2,
-      "name": "Euro5 Hi-Octane (Diesel)",
-      "urduName": "یورو 5 ہائی اوکٹین ڈیزل",
-      "price": 346.00,
-      "previousPrice": 348.00,
-      "unit": "/ Liter",
-      "currency": "PKR",
-      "iconEmoji": "🚚",
-      "breakdown": {
-        "exRefineryPrice": 257.50,
-        "petroleumLevy": 60.00,
-        "inlandFreightMargin": 8.50,
-        "omcMargin": 10.00,
-        "dealerMargin": 10.00,
-        "generalSalesTax": 0.00
-      }
+      "Type": 2,
+      "Name": "Euro5 Hi-Octane (Diesel)",
+      "UrduName": "\u06CC\u0648\u0631\u0648 5 \u06C1\u0627\u0626\u06CC \u0627\u0648\u06A9\u0679\u06CC\u0646 \u0688\u06CC\u0632\u0644",
+      "Price": 346.00,
+      "PreviousPrice": 348.00,
+      "Change": -2.00,
+      "Unit": "/ Liter",
+      "Currency": "PKR",
+      "IconEmoji": "\uD83D\uDE9A",
+      "Breakdown": {
+        "ExRefineryPrice": 257.50,
+        "PetroleumLevy": 60.00,
+        "InlandFreightMargin": 8.50,
+        "OmcMargin": 10.00,
+        "DealerMargin": 10.00,
+        "GeneralSalesTax": 0.00
+      },
+      "LpgBreakdown": null
     },
     {
-      "type": 3,
-      "name": "LPG",
-      "urduName": "ایل پی جی (مائع گیس)",
-      "price": 294.08,
-      "previousPrice": 291.50,
-      "unit": "/ Kg",
-      "currency": "PKR",
-      "iconEmoji": "🔥",
-      "lpgBreakdown": {
-        "domesticCylinder118Kg": 3470.14,
-        "commercialCylinder454Kg": 13351.00
+      "Type": 3,
+      "Name": "LPG",
+      "UrduName": "\u0627\u06CC\u0644 \u067E\u06CC \u062C\u06CC (\u0645\u0627\u0626\u0639 \u06AF\u06CC\u0633)",
+      "Price": 294.08,
+      "PreviousPrice": 291.50,
+      "Change": 2.58,
+      "Unit": "/ Kg",
+      "Currency": "PKR",
+      "IconEmoji": "\uD83D\uDD25",
+      "Breakdown": null,
+      "LpgBreakdown": {
+        "DomesticCylinder118Kg": 3470.14,
+        "CommercialCylinder454Kg": 13351.00
       }
     }
   ],
-  "history": [
-    { "effectiveDate": "2026-11-27", "displayDate": "27 Nov 2026", "euro5Premier": 313.00, "euro5OctanePlus": 399.00, "euro5HiOctaneDiesel": 346.00, "lpg": 294.08 },
-    { "effectiveDate": "2026-11-25", "displayDate": "25 Nov 2026", "euro5Premier": 314.00, "euro5OctanePlus": 399.00, "euro5HiOctaneDiesel": 347.50, "lpg": 293.00 },
-    { "effectiveDate": "2026-11-22", "displayDate": "22 Nov 2026", "euro5Premier": 316.50, "euro5OctanePlus": 402.00, "euro5HiOctaneDiesel": 349.00, "lpg": 292.50 },
-    { "effectiveDate": "2026-11-19", "displayDate": "19 Nov 2026", "euro5Premier": 319.00, "euro5OctanePlus": 405.00, "euro5HiOctaneDiesel": 352.00, "lpg": 292.00 },
-    { "effectiveDate": "2026-11-16", "displayDate": "16 Nov 2026", "euro5Premier": 322.00, "euro5OctanePlus": 408.00, "euro5HiOctaneDiesel": 355.00, "lpg": 291.50 },
-    { "effectiveDate": "2026-11-13", "displayDate": "13 Nov 2026", "euro5Premier": 326.50, "euro5OctanePlus": 412.00, "euro5HiOctaneDiesel": 358.50, "lpg": 290.00 },
-    { "effectiveDate": "2026-11-10", "displayDate": "10 Nov 2026", "euro5Premier": 331.00, "euro5OctanePlus": 415.00, "euro5HiOctaneDiesel": 361.00, "lpg": 289.50 },
-    { "effectiveDate": "2026-11-06", "displayDate": "06 Nov 2026", "euro5Premier": 335.50, "euro5OctanePlus": 418.00, "euro5HiOctaneDiesel": 364.00, "lpg": 289.00 },
-    { "effectiveDate": "2026-11-03", "displayDate": "03 Nov 2026", "euro5Premier": 338.00, "euro5OctanePlus": 420.00, "euro5HiOctaneDiesel": 366.50, "lpg": 288.50 },
-    { "effectiveDate": "2026-11-01", "displayDate": "01 Nov 2026", "euro5Premier": 342.00, "euro5OctanePlus": 425.00, "euro5HiOctaneDiesel": 369.00, "lpg": 288.00 },
-    { "effectiveDate": "2026-10-29", "displayDate": "29 Oct 2026", "euro5Premier": 346.50, "euro5OctanePlus": 428.00, "euro5HiOctaneDiesel": 372.00, "lpg": 287.00 },
-    { "effectiveDate": "2026-10-26", "displayDate": "26 Oct 2026", "euro5Premier": 352.00, "euro5OctanePlus": 432.00, "euro5HiOctaneDiesel": 376.50, "lpg": 286.00 },
-    { "effectiveDate": "2026-10-22", "displayDate": "22 Oct 2026", "euro5Premier": 358.00, "euro5OctanePlus": 438.00, "euro5HiOctaneDiesel": 382.00, "lpg": 285.50 },
-    { "effectiveDate": "2026-10-18", "displayDate": "18 Oct 2026", "euro5Premier": 364.00, "euro5OctanePlus": 442.00, "euro5HiOctaneDiesel": 387.00, "lpg": 285.00 },
-    { "effectiveDate": "2026-10-15", "displayDate": "15 Oct 2026", "euro5Premier": 371.50, "euro5OctanePlus": 448.00, "euro5HiOctaneDiesel": 392.50, "lpg": 284.50 },
-    { "effectiveDate": "2026-10-11", "displayDate": "11 Oct 2026", "euro5Premier": 376.00, "euro5OctanePlus": 452.00, "euro5HiOctaneDiesel": 396.00, "lpg": 283.50 },
-    { "effectiveDate": "2026-10-07", "displayDate": "07 Oct 2026", "euro5Premier": 382.00, "euro5OctanePlus": 458.00, "euro5HiOctaneDiesel": 401.00, "lpg": 282.00 },
-    { "effectiveDate": "2026-10-03", "displayDate": "03 Oct 2026", "euro5Premier": 386.50, "euro5OctanePlus": 462.00, "euro5HiOctaneDiesel": 405.50, "lpg": 281.00 },
-    { "effectiveDate": "2026-10-01", "displayDate": "01 Oct 2026", "euro5Premier": 390.00, "euro5OctanePlus": 465.00, "euro5HiOctaneDiesel": 410.00, "lpg": 280.00 },
-    { "effectiveDate": "2026-09-28", "displayDate": "28 Sep 2026", "euro5Premier": 387.50, "euro5OctanePlus": 460.00, "euro5HiOctaneDiesel": 406.00, "lpg": 279.50 },
-    { "effectiveDate": "2026-09-22", "displayDate": "22 Sep 2026", "euro5Premier": 382.00, "euro5OctanePlus": 454.00, "euro5HiOctaneDiesel": 400.00, "lpg": 279.00 },
-    { "effectiveDate": "2026-09-16", "displayDate": "16 Sep 2026", "euro5Premier": 375.00, "euro5OctanePlus": 446.00, "euro5HiOctaneDiesel": 394.00, "lpg": 278.00 },
-    { "effectiveDate": "2026-09-08", "displayDate": "08 Sep 2026", "euro5Premier": 368.00, "euro5OctanePlus": 439.00, "euro5HiOctaneDiesel": 387.00, "lpg": 277.00 },
-    { "effectiveDate": "2026-09-01", "displayDate": "01 Sep 2026", "euro5Premier": 362.00, "euro5OctanePlus": 432.00, "euro5HiOctaneDiesel": 382.00, "lpg": 275.50 },
-    { "effectiveDate": "2026-08-25", "displayDate": "25 Aug 2026", "euro5Premier": 355.00, "euro5OctanePlus": 425.00, "euro5HiOctaneDiesel": 376.00, "lpg": 274.50 },
-    { "effectiveDate": "2026-08-16", "displayDate": "16 Aug 2026", "euro5Premier": 345.00, "euro5OctanePlus": 420.00, "euro5HiOctaneDiesel": 370.00, "lpg": 273.00 },
-    { "effectiveDate": "2026-08-08", "displayDate": "08 Aug 2026", "euro5Premier": 338.00, "euro5OctanePlus": 412.00, "euro5HiOctaneDiesel": 362.00, "lpg": 270.00 },
-    { "effectiveDate": "2026-08-01", "displayDate": "01 Aug 2026", "euro5Premier": 330.00, "euro5OctanePlus": 405.00, "euro5HiOctaneDiesel": 355.00, "lpg": 268.00 },
-    { "effectiveDate": "2026-07-01", "displayDate": "01 Jul 2026", "euro5Premier": 299.00, "euro5OctanePlus": 375.00, "euro5HiOctaneDiesel": 325.00, "lpg": 265.00 },
-    { "effectiveDate": "2026-04-03", "displayDate": "03 Apr 2026", "euro5Premier": 458.40, "euro5OctanePlus": 510.00, "euro5HiOctaneDiesel": 465.00, "lpg": 315.00 },
-    { "effectiveDate": "2026-01-01", "displayDate": "01 Jan 2026", "euro5Premier": 253.17, "euro5OctanePlus": 310.00, "euro5HiOctaneDiesel": 265.65, "lpg": 240.00 }
+  "History": [
+    {
+      "EffectiveDate": "2026-11-27",
+      "DisplayDate": "27 Nov 2026",
+      "Euro5Premier": 313.00,
+      "Euro5OctanePlus": 399.00,
+      "Euro5HiOctaneDiesel": 346.00,
+      "Lpg": 294.08
+    },
+    {
+      "EffectiveDate": "2026-11-25",
+      "DisplayDate": "25 Nov 2026",
+      "Euro5Premier": 314.00,
+      "Euro5OctanePlus": 399.00,
+      "Euro5HiOctaneDiesel": 347.50,
+      "Lpg": 293.00
+    },
+    {
+      "EffectiveDate": "2026-11-22",
+      "DisplayDate": "22 Nov 2026",
+      "Euro5Premier": 316.50,
+      "Euro5OctanePlus": 402.00,
+      "Euro5HiOctaneDiesel": 349.00,
+      "Lpg": 292.50
+    },
+    {
+      "EffectiveDate": "2026-11-19",
+      "DisplayDate": "19 Nov 2026",
+      "Euro5Premier": 319.00,
+      "Euro5OctanePlus": 405.00,
+      "Euro5HiOctaneDiesel": 352.00,
+      "Lpg": 292.00
+    },
+    {
+      "EffectiveDate": "2026-11-16",
+      "DisplayDate": "16 Nov 2026",
+      "Euro5Premier": 322.00,
+      "Euro5OctanePlus": 408.00,
+      "Euro5HiOctaneDiesel": 355.00,
+      "Lpg": 291.50
+    },
+    {
+      "EffectiveDate": "2026-11-13",
+      "DisplayDate": "13 Nov 2026",
+      "Euro5Premier": 326.50,
+      "Euro5OctanePlus": 412.00,
+      "Euro5HiOctaneDiesel": 358.50,
+      "Lpg": 290.00
+    },
+    {
+      "EffectiveDate": "2026-11-10",
+      "DisplayDate": "10 Nov 2026",
+      "Euro5Premier": 331.00,
+      "Euro5OctanePlus": 415.00,
+      "Euro5HiOctaneDiesel": 361.00,
+      "Lpg": 289.50
+    },
+    {
+      "EffectiveDate": "2026-11-06",
+      "DisplayDate": "06 Nov 2026",
+      "Euro5Premier": 335.50,
+      "Euro5OctanePlus": 418.00,
+      "Euro5HiOctaneDiesel": 364.00,
+      "Lpg": 289.00
+    },
+    {
+      "EffectiveDate": "2026-11-03",
+      "DisplayDate": "03 Nov 2026",
+      "Euro5Premier": 338.00,
+      "Euro5OctanePlus": 420.00,
+      "Euro5HiOctaneDiesel": 366.50,
+      "Lpg": 288.50
+    },
+    {
+      "EffectiveDate": "2026-11-01",
+      "DisplayDate": "01 Nov 2026",
+      "Euro5Premier": 342.00,
+      "Euro5OctanePlus": 425.00,
+      "Euro5HiOctaneDiesel": 369.00,
+      "Lpg": 288.00
+    },
+    {
+      "EffectiveDate": "2026-10-29",
+      "DisplayDate": "29 Oct 2026",
+      "Euro5Premier": 346.50,
+      "Euro5OctanePlus": 428.00,
+      "Euro5HiOctaneDiesel": 372.00,
+      "Lpg": 287.00
+    },
+    {
+      "EffectiveDate": "2026-10-26",
+      "DisplayDate": "26 Oct 2026",
+      "Euro5Premier": 352.00,
+      "Euro5OctanePlus": 432.00,
+      "Euro5HiOctaneDiesel": 376.50,
+      "Lpg": 286.00
+    },
+    {
+      "EffectiveDate": "2026-10-22",
+      "DisplayDate": "22 Oct 2026",
+      "Euro5Premier": 358.00,
+      "Euro5OctanePlus": 438.00,
+      "Euro5HiOctaneDiesel": 382.00,
+      "Lpg": 285.50
+    },
+    {
+      "EffectiveDate": "2026-10-18",
+      "DisplayDate": "18 Oct 2026",
+      "Euro5Premier": 364.00,
+      "Euro5OctanePlus": 442.00,
+      "Euro5HiOctaneDiesel": 387.00,
+      "Lpg": 285.00
+    },
+    {
+      "EffectiveDate": "2026-10-15",
+      "DisplayDate": "15 Oct 2026",
+      "Euro5Premier": 371.50,
+      "Euro5OctanePlus": 448.00,
+      "Euro5HiOctaneDiesel": 392.50,
+      "Lpg": 284.50
+    },
+    {
+      "EffectiveDate": "2026-10-11",
+      "DisplayDate": "11 Oct 2026",
+      "Euro5Premier": 376.00,
+      "Euro5OctanePlus": 452.00,
+      "Euro5HiOctaneDiesel": 396.00,
+      "Lpg": 283.50
+    },
+    {
+      "EffectiveDate": "2026-10-07",
+      "DisplayDate": "07 Oct 2026",
+      "Euro5Premier": 382.00,
+      "Euro5OctanePlus": 458.00,
+      "Euro5HiOctaneDiesel": 401.00,
+      "Lpg": 282.00
+    },
+    {
+      "EffectiveDate": "2026-10-03",
+      "DisplayDate": "03 Oct 2026",
+      "Euro5Premier": 386.50,
+      "Euro5OctanePlus": 462.00,
+      "Euro5HiOctaneDiesel": 405.50,
+      "Lpg": 281.00
+    },
+    {
+      "EffectiveDate": "2026-10-01",
+      "DisplayDate": "01 Oct 2026",
+      "Euro5Premier": 390.00,
+      "Euro5OctanePlus": 465.00,
+      "Euro5HiOctaneDiesel": 410.00,
+      "Lpg": 280.00
+    },
+    {
+      "EffectiveDate": "2026-09-28",
+      "DisplayDate": "28 Sep 2026",
+      "Euro5Premier": 387.50,
+      "Euro5OctanePlus": 460.00,
+      "Euro5HiOctaneDiesel": 406.00,
+      "Lpg": 279.50
+    },
+    {
+      "EffectiveDate": "2026-09-22",
+      "DisplayDate": "22 Sep 2026",
+      "Euro5Premier": 382.00,
+      "Euro5OctanePlus": 454.00,
+      "Euro5HiOctaneDiesel": 400.00,
+      "Lpg": 279.00
+    },
+    {
+      "EffectiveDate": "2026-09-16",
+      "DisplayDate": "16 Sep 2026",
+      "Euro5Premier": 375.00,
+      "Euro5OctanePlus": 446.00,
+      "Euro5HiOctaneDiesel": 394.00,
+      "Lpg": 278.00
+    },
+    {
+      "EffectiveDate": "2026-09-08",
+      "DisplayDate": "08 Sep 2026",
+      "Euro5Premier": 368.00,
+      "Euro5OctanePlus": 439.00,
+      "Euro5HiOctaneDiesel": 387.00,
+      "Lpg": 277.00
+    },
+    {
+      "EffectiveDate": "2026-09-01",
+      "DisplayDate": "01 Sep 2026",
+      "Euro5Premier": 362.00,
+      "Euro5OctanePlus": 432.00,
+      "Euro5HiOctaneDiesel": 382.00,
+      "Lpg": 275.50
+    },
+    {
+      "EffectiveDate": "2026-08-25",
+      "DisplayDate": "25 Aug 2026",
+      "Euro5Premier": 355.00,
+      "Euro5OctanePlus": 425.00,
+      "Euro5HiOctaneDiesel": 376.00,
+      "Lpg": 274.50
+    },
+    {
+      "EffectiveDate": "2026-08-16",
+      "DisplayDate": "16 Aug 2026",
+      "Euro5Premier": 345.00,
+      "Euro5OctanePlus": 420.00,
+      "Euro5HiOctaneDiesel": 370.00,
+      "Lpg": 273.00
+    },
+    {
+      "EffectiveDate": "2026-08-08",
+      "DisplayDate": "08 Aug 2026",
+      "Euro5Premier": 338.00,
+      "Euro5OctanePlus": 412.00,
+      "Euro5HiOctaneDiesel": 362.00,
+      "Lpg": 270.00
+    },
+    {
+      "EffectiveDate": "2026-08-01",
+      "DisplayDate": "01 Aug 2026",
+      "Euro5Premier": 330.00,
+      "Euro5OctanePlus": 405.00,
+      "Euro5HiOctaneDiesel": 355.00,
+      "Lpg": 268.00
+    },
+    {
+      "EffectiveDate": "2026-07-01",
+      "DisplayDate": "01 Jul 2026",
+      "Euro5Premier": 299.00,
+      "Euro5OctanePlus": 375.00,
+      "Euro5HiOctaneDiesel": 325.00,
+      "Lpg": 265.00
+    },
+    {
+      "EffectiveDate": "2026-04-03",
+      "DisplayDate": "03 Apr 2026",
+      "Euro5Premier": 458.40,
+      "Euro5OctanePlus": 510.00,
+      "Euro5HiOctaneDiesel": 465.00,
+      "Lpg": 315.00
+    },
+    {
+      "EffectiveDate": "2026-01-01",
+      "DisplayDate": "01 Jan 2026",
+      "Euro5Premier": 253.17,
+      "Euro5OctanePlus": 310.00,
+      "Euro5HiOctaneDiesel": 265.65,
+      "Lpg": 240.00
+    }
   ]
 }
